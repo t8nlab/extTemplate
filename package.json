@@ -1,0 +1,32 @@
+{
+  "name": "ext-template",
+  "version": "1.0.0",
+  "description": "Standard template for creating TitanPL extensions.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "titan.json",
+    "utils/",
+    "README.md"
+  ],
+  "keywords": [
+    "titanpl",
+    "titan",
+    "extension"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@titanpl/core": "latest",
+    "@titanpl/native": "latest",
+    "@titanpl/node": "latest",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6"
+  }
+}
